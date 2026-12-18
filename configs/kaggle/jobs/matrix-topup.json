@@ -1,0 +1,20 @@
+{
+  "slug": "sc4001gp-matrix-topup",
+  "title": "sc4001gp matrix topup",
+  "internet": true,
+  "guard_hours": 1.5,
+  "chains": [
+    [
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 0 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 1 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 2 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 3 --device cuda"
+    ],
+    [
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-5k.yaml --seed 3 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-5k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-5k.yaml --seed 0 --device cuda"
+    ]
+  ]
+}

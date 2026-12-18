@@ -1,0 +1,14 @@
+{
+  "slug": "sc4001gp-tc1-nemo",
+  "title": "sc4001gp tc1 nemo",
+  "guard_hours": 5.7,
+  "pytest": false,
+  "platform_label": "tc1-cpu",
+  "chains": [
+    [
+      "{nemo_python} scripts/score_nemo.py infer --split val",
+      "{nemo_python} scripts/score_nemo.py infer --split test",
+      "python scripts/score_nemo.py score"
+    ]
+  ]
+}

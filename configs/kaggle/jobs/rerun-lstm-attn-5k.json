@@ -1,0 +1,10 @@
+{
+  "slug": "rerun-lstm-attn-5k",
+  "title": "rerun lstm attn 5k",
+  "guard_hours": 5.7,
+  "chains": [
+    [
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 0 --device cuda --set experiment=itn-size-rerun"
+    ]
+  ]
+}

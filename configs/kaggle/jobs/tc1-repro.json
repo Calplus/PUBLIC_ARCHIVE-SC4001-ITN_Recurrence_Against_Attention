@@ -1,0 +1,23 @@
+{
+  "slug": "sc4001gp-tc1-repro",
+  "title": "sc4001gp tc1 repro",
+  "guard_hours": 5.7,
+  "chains": [
+    [
+      "python scripts/run_experiment.py configs/itn-size_tf-char-100k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-20k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-5k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-extrap_tf-char-short-100k.yaml --seed 0 --device cuda --set experiment=itn-extrap-repro"
+    ],
+    [
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-100k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-100k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-20k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-20k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-5k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-5k.yaml --seed 0 --device cuda --set experiment=itn-size-repro",
+      "python scripts/run_experiment.py configs/itn-extrap_lstm-attn-short-100k.yaml --seed 0 --device cuda --set experiment=itn-extrap-repro",
+      "python scripts/run_experiment.py configs/itn-extrap_lstm-fixed-short-100k.yaml --seed 0 --device cuda --set experiment=itn-extrap-repro"
+    ]
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "sc4001gp-ref-repro-2",
+  "title": "sc4001gp ref repro 2",
+  "internet": true,
+  "requirements": "requirements-t5.txt",
+  "platform_label": "kaggle-t4",
+  "guard_hours": 1,
+  "chains": [
+    [
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-20k.yaml --seed 0 --device cuda --set experiment=itn-ref-repro"
+    ],
+    [
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-5k.yaml --seed 0 --device cuda --set experiment=itn-ref-repro"
+    ]
+  ]
+}

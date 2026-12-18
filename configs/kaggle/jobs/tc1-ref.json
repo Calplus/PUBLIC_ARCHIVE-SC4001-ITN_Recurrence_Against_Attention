@@ -1,0 +1,37 @@
+{
+  "slug": "sc4001gp-tc1-ref",
+  "title": "sc4001gp tc1 ref",
+  "guard_hours": 5.7,
+  "chains": [
+    [
+      "python scripts/search_t5.py run --family t5-pre --size 20k --device cuda --wait-minutes 60",
+      "python scripts/search_t5.py select --family t5-pre --size 20k",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-100k.yaml --seed 0 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-100k.yaml --seed 1 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-20k.yaml --seed 2 --device cuda --wait-minutes 30"
+    ],
+    [
+      "python scripts/search_t5.py run --family t5-pre --size 5k --device cuda",
+      "python scripts/search_t5.py select --family t5-pre --size 5k",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-5k.yaml --seed 0 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-5k.yaml --seed 1 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-5k.yaml --seed 2 --device cuda",
+      "python scripts/search_t5.py run --family t5-lora --size 20k --lrs 0.003 --batches 256 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-20k.yaml --seed 0 --device cuda --wait-minutes 120",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-20k.yaml --seed 1 --device cuda --wait-minutes 60",
+      "python scripts/run_t5.py configs/itn-ref_t5-lora-100k.yaml --seed 2 --device cuda --wait-minutes 240"
+    ],
+    [
+      "python scripts/search_t5.py run --family t5-lora --size 20k --lrs 0.0003 0.001 --batches 64 256 --device cuda",
+      "python scripts/search_t5.py run --family t5-lora --size 20k --lrs 0.003 --batches 64 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-5k.yaml --seed 0 --device cuda --set experiment=itn-ref-repeat --wait-minutes 60",
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-100k.yaml --seed 2 --device cuda --wait-minutes 120",
+      "python scripts/run_t5.py configs/itn-ref_t5-lora-100k.yaml --seed 1 --device cuda --wait-minutes 240"
+    ],
+    [
+      "python scripts/search_t5.py run --family t5-lora --size 20k --device cuda --wait-minutes 300",
+      "python scripts/search_t5.py select --family t5-lora --size 20k",
+      "python scripts/run_t5.py configs/itn-ref_t5-lora-100k.yaml --seed 0 --device cuda --wait-minutes 30"
+    ]
+  ]
+}

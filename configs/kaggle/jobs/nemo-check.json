@@ -1,0 +1,16 @@
+{
+  "slug": "sc4001gp-nemo-check",
+  "title": "sc4001gp nemo check",
+  "gpu": false,
+  "internet": true,
+  "requirements": "requirements-nemo.txt",
+  "guard_hours": 6,
+  "pytest": false,
+  "platform_label": "kaggle-cpu",
+  "chains": [
+    [
+      "{nemo_python} scripts/score_nemo.py infer --split val --out outputs/results/itn-ref-check/nemo_val_raw.jsonl --force",
+      "{nemo_python} scripts/score_nemo.py infer --split test --out outputs/results/itn-ref-check/nemo_test_raw.jsonl --force"
+    ]
+  ]
+}

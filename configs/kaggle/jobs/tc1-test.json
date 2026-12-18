@@ -1,0 +1,12 @@
+{
+  "slug": "sc4001gp-tc1-test",
+  "title": "sc4001gp tc1 test",
+  "guard_hours": 1,
+  "smoke": true,
+  "pytest": true,
+  "chains": [
+    [
+      "python scripts/run_experiment.py configs/itn-pilot_lstm-attn-20k.yaml --seed 0 --device cuda"
+    ]
+  ]
+}

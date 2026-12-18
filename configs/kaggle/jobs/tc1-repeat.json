@@ -1,0 +1,14 @@
+{
+  "slug": "sc4001gp-tc1-repeat",
+  "title": "sc4001gp tc1 repeat",
+  "guard_hours": 5.7,
+  "chains": [
+    [
+      "python scripts/run_experiment.py configs/itn-size_tf-char-100k.yaml --seed 0 --device cuda --set experiment=itn-size-repeat"
+    ],
+    [
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-100k.yaml --seed 0 --device cuda --set experiment=itn-size-repeat",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-20k.yaml --seed 0 --device cuda --set experiment=itn-size-repeat"
+    ]
+  ]
+}

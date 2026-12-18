@@ -1,0 +1,952 @@
+{
+ "prepared_at": "2026-10-29",
+ "split_seed": 2026,
+ "block_size": 1000,
+ "split_unit": "block",
+ "parameters": {
+  "train_sizes": [
+   5000,
+   20000,
+   100000
+  ],
+  "size_labels": [
+   "5k",
+   "20k",
+   "100k"
+  ],
+  "val_size": 10000,
+  "test_size": 10000,
+  "max_words": 50,
+  "short_max_words": 20
+ },
+ "raw": {
+  "file": "en_train.csv.zip",
+  "sha256": "43135543252ffca70383b80f071d42f209fe15004aa3ad6e9f64b52f92ba2bed",
+  "bytes": 73100944,
+  "rows": 9918441,
+  "sentences": 748066,
+  "class_counts": {
+   "ADDRESS": 522,
+   "CARDINAL": 133744,
+   "DATE": 258348,
+   "DECIMAL": 9821,
+   "DIGIT": 5442,
+   "ELECTRONIC": 5162,
+   "FRACTION": 1196,
+   "LETTERS": 152795,
+   "MEASURE": 14783,
+   "MONEY": 6128,
+   "ORDINAL": 12703,
+   "PLAIN": 7353693,
+   "PUNCT": 1880507,
+   "TELEPHONE": 4024,
+   "TIME": 1465,
+   "VERBATIM": 78108
+  },
+  "self_by_class": {},
+  "sil_by_class": {
+   "PLAIN": 2
+  },
+  "letter_marker_by_class": {},
+  "order": {
+   "distinct_ids": 748066,
+   "ascending": true,
+   "consecutive_share": 1.0,
+   "rows_of_a_sentence_contiguous": true,
+   "runs": [
+    {
+     "start_position": 0,
+     "ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+     ]
+    },
+    {
+     "start_position": 187011,
+     "ids": [
+      187011,
+      187012,
+      187013,
+      187014,
+      187015,
+      187016,
+      187017,
+      187018,
+      187019,
+      187020,
+      187021,
+      187022,
+      187023,
+      187024,
+      187025,
+      187026,
+      187027,
+      187028,
+      187029,
+      187030
+     ]
+    },
+    {
+     "start_position": 374023,
+     "ids": [
+      374023,
+      374024,
+      374025,
+      374026,
+      374027,
+      374028,
+      374029,
+      374030,
+      374031,
+      374032,
+      374033,
+      374034,
+      374035,
+      374036,
+      374037,
+      374038,
+      374039,
+      374040,
+      374041,
+      374042
+     ]
+    },
+    {
+     "start_position": 561034,
+     "ids": [
+      561034,
+      561035,
+      561036,
+      561037,
+      561038,
+      561039,
+      561040,
+      561041,
+      561042,
+      561043,
+      561044,
+      561045,
+      561046,
+      561047,
+      561048,
+      561049,
+      561050,
+      561051,
+      561052,
+      561053
+     ]
+    },
+    {
+     "start_position": 748046,
+     "ids": [
+      748046,
+      748047,
+      748048,
+      748049,
+      748050,
+      748051,
+      748052,
+      748053,
+      748054,
+      748055,
+      748056,
+      748057,
+      748058,
+      748059,
+      748060,
+      748061,
+      748062,
+      748063,
+      748064,
+      748065
+     ]
+    }
+   ]
+  },
+  "rows_in_order": true
+ },
+ "mapping": {
+  "sha256": "ffba78359a5691f822658edad1a2d4968c8a2993a9b3f67179e59a98fa4d6dab",
+  "counts": {
+   "U+2044": {
+    "char": "⁄",
+    "mapped_to": "/",
+    "written": {
+     "FRACTION": 86,
+     "MEASURE": 7
+    },
+    "spoken": {}
+   },
+   "U+00D7": {
+    "char": "×",
+    "mapped_to": "x",
+    "written": {
+     "VERBATIM": 2
+    },
+    "spoken": {}
+   },
+   "U+00B9": {
+    "char": "¹",
+    "mapped_to": "1",
+    "written": {
+     "VERBATIM": 2
+    },
+    "spoken": {
+     "VERBATIM": 2
+    }
+   },
+   "U+00B2": {
+    "char": "²",
+    "mapped_to": "2",
+    "written": {
+     "MEASURE": 987,
+     "VERBATIM": 16
+    },
+    "spoken": {}
+   },
+   "U+00B3": {
+    "char": "³",
+    "mapped_to": "3",
+    "written": {
+     "MEASURE": 13,
+     "VERBATIM": 6
+    },
+    "spoken": {
+     "MEASURE": 2
+    }
+   },
+   "U+2076": {
+    "char": "⁶",
+    "mapped_to": "6",
+    "written": {
+     "VERBATIM": 1
+    },
+    "spoken": {
+     "VERBATIM": 1
+    }
+   },
+   "U+207F": {
+    "char": "ⁿ",
+    "mapped_to": "n",
+    "written": {
+     "VERBATIM": 2
+    },
+    "spoken": {
+     "VERBATIM": 2
+    }
+   }
+  }
+ },
+ "excluded_chars": {
+  "U+007E": {
+   "char": "~",
+   "sentences": 79
+  },
+  "U+00A5": {
+   "char": "¥",
+   "sentences": 19
+  },
+  "U+03BC": {
+   "char": "μ",
+   "sentences": 157
+  }
+ },
+ "outside_class_sentences_by_class": {
+  "ADDRESS": 473,
+  "DIGIT": 4308,
+  "ELECTRONIC": 4839,
+  "FRACTION": 1116,
+  "LETTERS": 117099,
+  "TELEPHONE": 3850,
+  "TIME": 1202,
+  "VERBATIM": 32367
+ },
+ "removed": {
+  "punct_rows": 1880507,
+  "sentences_only_punct": 0,
+  "sentences_excluded_character": 255,
+  "sentences_outside_class_set": 147049,
+  "sentences_empty": 0,
+  "sentences_with_digit": 12,
+  "sentences_over_max_words": 13,
+  "sentences_duplicate_src": 2654
+ },
+ "sentence_flow": {
+  "raw": 748066,
+  "after_punct_drop": 748066,
+  "after_character_and_class_filters": 600762,
+  "pool": 598083
+ },
+ "pools": {
+  "train": 479010,
+  "val": 59670,
+  "test": 59403,
+  "units": {
+   "val": 75,
+   "test": 75,
+   "train": 599
+  }
+ },
+ "rarity_order": {
+  "by_training_pool_sentence_count": [
+   "MONEY",
+   "DECIMAL",
+   "ORDINAL",
+   "MEASURE",
+   "CARDINAL",
+   "DATE"
+  ],
+  "sentence_counts": {
+   "CARDINAL": 49142,
+   "ORDINAL": 7109,
+   "DECIMAL": 4600,
+   "DATE": 143028,
+   "MONEY": 3194,
+   "MEASURE": 7305
+  }
+ },
+ "stratum_shares": {
+  "none": 0.2,
+  "CARDINAL": 0.18820612789761412,
+  "ORDINAL": 0.029936008814679838,
+  "DECIMAL": 0.019358393016061366,
+  "DATE": 0.5235835063779294,
+  "MONEY": 0.013535618934610333,
+  "MEASURE": 0.02538034495910497
+ },
+ "training_pool_stratum_counts": {
+  "CARDINAL": 44411,
+  "DATE": 123550,
+  "DECIMAL": 4568,
+  "MEASURE": 5989,
+  "MONEY": 3194,
+  "ORDINAL": 7064,
+  "none": 290234
+ },
+ "vocab": {
+  "src_size": 33,
+  "tgt_size": 56,
+  "oov": {
+   "val": {
+    "src": {
+     "characters": 769545,
+     "oov_characters": 0,
+     "rate": 0.0,
+     "sentences_with_oov": 0
+    },
+    "tgt": {
+     "characters": 607435,
+     "oov_characters": 0,
+     "rate": 0.0,
+     "sentences_with_oov": 0
+    }
+   },
+   "test": {
+    "src": {
+     "characters": 765371,
+     "oov_characters": 0,
+     "rate": 0.0,
+     "sentences_with_oov": 0
+    },
+    "tgt": {
+     "characters": 604349,
+     "oov_characters": 0,
+     "rate": 0.0,
+     "sentences_with_oov": 0
+    }
+   }
+  }
+ },
+ "splits": {
+  "train-5k": {
+   "sentences": 5000,
+   "spans_per_class": {
+    "CARDINAL": 1428,
+    "ORDINAL": 191,
+    "DECIMAL": 119,
+    "DATE": 3368,
+    "MONEY": 97,
+    "MEASURE": 198
+   },
+   "sentences_per_class": {
+    "CARDINAL": 1029,
+    "ORDINAL": 168,
+    "DECIMAL": 104,
+    "DATE": 3047,
+    "MONEY": 77,
+    "MEASURE": 147
+   },
+   "single_class_sentences": {
+    "CARDINAL": 603,
+    "ORDINAL": 100,
+    "DECIMAL": 41,
+    "DATE": 2621,
+    "MONEY": 54,
+    "MEASURE": 63
+   },
+   "no_span_sentences": 987,
+   "no_span_share": 0.1974,
+   "span_count_distribution": {
+    "counts": {
+     "1": 2994,
+     "2": 757,
+     "3+": 262
+    },
+    "share_of_span_sentences": {
+     "1": 0.7460752554198854,
+     "2": 0.1886369299775729,
+     "3+": 0.06528781460254174
+    }
+   },
+   "n_words": {
+    "mean": 12.6138,
+    "max": 39,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 10.0,
+     "0.5": 12.0,
+     "0.6": 14.0,
+     "0.7": 16.0,
+     "0.8": 18.0,
+     "0.9": 21.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 926,
+    "DATE": 2621,
+    "DECIMAL": 102,
+    "MEASURE": 120,
+    "MONEY": 77,
+    "ORDINAL": 167,
+    "none": 987
+   }
+  },
+  "train-20k": {
+   "sentences": 20000,
+   "spans_per_class": {
+    "CARDINAL": 5851,
+    "ORDINAL": 659,
+    "DECIMAL": 458,
+    "DATE": 13342,
+    "MONEY": 394,
+    "MEASURE": 774
+   },
+   "sentences_per_class": {
+    "CARDINAL": 4163,
+    "ORDINAL": 599,
+    "DECIMAL": 393,
+    "DATE": 12136,
+    "MONEY": 306,
+    "MEASURE": 605
+   },
+   "single_class_sentences": {
+    "CARDINAL": 2463,
+    "ORDINAL": 353,
+    "DECIMAL": 129,
+    "DATE": 10440,
+    "MONEY": 222,
+    "MEASURE": 250
+   },
+   "no_span_sentences": 4039,
+   "no_span_share": 0.20195,
+   "span_count_distribution": {
+    "counts": {
+     "1": 11988,
+     "2": 2909,
+     "3+": 1064
+    },
+    "share_of_span_sentences": {
+     "1": 0.7510807593509179,
+     "2": 0.1822567508301485,
+     "3+": 0.06666248981893365
+    }
+   },
+   "n_words": {
+    "mean": 12.58095,
+    "max": 47,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 10.0,
+     "0.5": 12.0,
+     "0.6": 14.0,
+     "0.7": 16.0,
+     "0.8": 18.0,
+     "0.9": 20.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 3737,
+    "DATE": 10440,
+    "DECIMAL": 387,
+    "MEASURE": 496,
+    "MONEY": 306,
+    "ORDINAL": 595,
+    "none": 4039
+   }
+  },
+  "train-100k": {
+   "sentences": 100000,
+   "spans_per_class": {
+    "CARDINAL": 29202,
+    "ORDINAL": 3350,
+    "DECIMAL": 2330,
+    "DATE": 66815,
+    "MONEY": 1716,
+    "MEASURE": 4020
+   },
+   "sentences_per_class": {
+    "CARDINAL": 20824,
+    "ORDINAL": 3014,
+    "DECIMAL": 1951,
+    "DATE": 60641,
+    "MONEY": 1353,
+    "MEASURE": 3117
+   },
+   "single_class_sentences": {
+    "CARDINAL": 12560,
+    "ORDINAL": 1825,
+    "DECIMAL": 692,
+    "DATE": 52361,
+    "MONEY": 918,
+    "MEASURE": 1375
+   },
+   "no_span_sentences": 20000,
+   "no_span_share": 0.2,
+   "span_count_distribution": {
+    "counts": {
+     "1": 60336,
+     "2": 14340,
+     "3+": 5324
+    },
+    "share_of_span_sentences": {
+     "1": 0.7542,
+     "2": 0.17925,
+     "3+": 0.06655
+    }
+   },
+   "n_words": {
+    "mean": 12.60363,
+    "max": 47,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 10.0,
+     "0.5": 12.0,
+     "0.6": 14.0,
+     "0.7": 16.0,
+     "0.8": 18.0,
+     "0.9": 20.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 18820,
+    "DATE": 52361,
+    "DECIMAL": 1935,
+    "MEASURE": 2538,
+    "MONEY": 1353,
+    "ORDINAL": 2993,
+    "none": 20000
+   }
+  },
+  "train-short-100k": {
+   "sentences": 100000,
+   "spans_per_class": {
+    "CARDINAL": 27091,
+    "ORDINAL": 3263,
+    "DECIMAL": 2309,
+    "DATE": 63167,
+    "MONEY": 1459,
+    "MEASURE": 3269
+   },
+   "sentences_per_class": {
+    "CARDINAL": 20412,
+    "ORDINAL": 3009,
+    "DECIMAL": 1946,
+    "DATE": 59422,
+    "MONEY": 1353,
+    "MEASURE": 2768
+   },
+   "single_class_sentences": {
+    "CARDINAL": 13337,
+    "ORDINAL": 2041,
+    "DECIMAL": 921,
+    "DATE": 52361,
+    "MONEY": 1024,
+    "MEASURE": 1628
+   },
+   "no_span_sentences": 20000,
+   "no_span_share": 0.2,
+   "span_count_distribution": {
+    "counts": {
+     "1": 63650,
+     "2": 13079,
+     "3+": 3271
+    },
+    "share_of_span_sentences": {
+     "1": 0.795625,
+     "2": 0.1634875,
+     "3+": 0.0408875
+    }
+   },
+   "n_words": {
+    "mean": 11.50161,
+    "max": 20,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 9.0,
+     "0.5": 11.0,
+     "0.6": 13.0,
+     "0.7": 15.0,
+     "0.8": 17.0,
+     "0.9": 19.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 18820,
+    "DATE": 52361,
+    "DECIMAL": 1935,
+    "MEASURE": 2538,
+    "MONEY": 1353,
+    "ORDINAL": 2993,
+    "none": 20000
+   }
+  },
+  "val": {
+   "sentences": 10000,
+   "spans_per_class": {
+    "CARDINAL": 2962,
+    "ORDINAL": 328,
+    "DECIMAL": 229,
+    "DATE": 6694,
+    "MONEY": 185,
+    "MEASURE": 416
+   },
+   "sentences_per_class": {
+    "CARDINAL": 2079,
+    "ORDINAL": 300,
+    "DECIMAL": 193,
+    "DATE": 6049,
+    "MONEY": 135,
+    "MEASURE": 317
+   },
+   "single_class_sentences": {
+    "CARDINAL": 1262,
+    "ORDINAL": 188,
+    "DECIMAL": 71,
+    "DATE": 5238,
+    "MONEY": 101,
+    "MEASURE": 138
+   },
+   "no_span_sentences": 2000,
+   "no_span_share": 0.2,
+   "span_count_distribution": {
+    "counts": {
+     "1": 6009,
+     "2": 1441,
+     "3+": 550
+    },
+    "share_of_span_sentences": {
+     "1": 0.751125,
+     "2": 0.180125,
+     "3+": 0.06875
+    }
+   },
+   "n_words": {
+    "mean": 12.5659,
+    "max": 47,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 10.0,
+     "0.5": 12.0,
+     "0.6": 14.0,
+     "0.7": 16.0,
+     "0.8": 18.0,
+     "0.9": 20.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 1882,
+    "DATE": 5238,
+    "DECIMAL": 193,
+    "MEASURE": 253,
+    "MONEY": 135,
+    "ORDINAL": 299,
+    "none": 2000
+   }
+  },
+  "val-short": {
+   "sentences": 9025,
+   "spans_per_class": {
+    "CARDINAL": 2343,
+    "ORDINAL": 293,
+    "DECIMAL": 142,
+    "DATE": 5742,
+    "MONEY": 88,
+    "MEASURE": 222
+   },
+   "sentences_per_class": {
+    "CARDINAL": 1745,
+    "ORDINAL": 269,
+    "DECIMAL": 118,
+    "DATE": 5373,
+    "MONEY": 78,
+    "MEASURE": 186
+   },
+   "single_class_sentences": {
+    "CARDINAL": 1146,
+    "ORDINAL": 183,
+    "DECIMAL": 63,
+    "DATE": 4755,
+    "MONEY": 61,
+    "MEASURE": 118
+   },
+   "no_span_sentences": 1985,
+   "no_span_share": 0.21994459833795013,
+   "span_count_distribution": {
+    "counts": {
+     "1": 5625,
+     "2": 1126,
+     "3+": 289
+    },
+    "share_of_span_sentences": {
+     "1": 0.7990056818181818,
+     "2": 0.15994318181818182,
+     "3+": 0.041051136363636366
+    }
+   },
+   "n_words": {
+    "mean": 11.405761772853186,
+    "max": 20,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 9.0,
+     "0.5": 11.0,
+     "0.6": 13.0,
+     "0.7": 15.0,
+     "0.8": 17.0,
+     "0.9": 19.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 1648,
+    "DATE": 4755,
+    "DECIMAL": 118,
+    "MEASURE": 173,
+    "MONEY": 78,
+    "ORDINAL": 268,
+    "none": 1985
+   }
+  },
+  "test": {
+   "sentences": 10000,
+   "spans_per_class": {
+    "CARDINAL": 2901,
+    "ORDINAL": 338,
+    "DECIMAL": 219,
+    "DATE": 6652,
+    "MONEY": 172,
+    "MEASURE": 408
+   },
+   "sentences_per_class": {
+    "CARDINAL": 2113,
+    "ORDINAL": 300,
+    "DECIMAL": 194,
+    "DATE": 6057,
+    "MONEY": 135,
+    "MEASURE": 321
+   },
+   "single_class_sentences": {
+    "CARDINAL": 1266,
+    "ORDINAL": 182,
+    "DECIMAL": 54,
+    "DATE": 5238,
+    "MONEY": 96,
+    "MEASURE": 118
+   },
+   "no_span_sentences": 2000,
+   "no_span_share": 0.2,
+   "span_count_distribution": {
+    "counts": {
+     "1": 6081,
+     "2": 1402,
+     "3+": 517
+    },
+    "share_of_span_sentences": {
+     "1": 0.760125,
+     "2": 0.17525,
+     "3+": 0.064625
+    }
+   },
+   "n_words": {
+    "mean": 12.5354,
+    "max": 43,
+    "quantiles": {
+     "0.1": 5.0,
+     "0.2": 7.0,
+     "0.3": 8.0,
+     "0.4": 10.0,
+     "0.5": 12.0,
+     "0.6": 14.0,
+     "0.7": 16.0,
+     "0.8": 18.0,
+     "0.9": 20.0
+    }
+   },
+   "strata": {
+    "CARDINAL": 1882,
+    "DATE": 5238,
+    "DECIMAL": 193,
+    "MEASURE": 253,
+    "MONEY": 135,
+    "ORDINAL": 299,
+    "none": 2000
+   }
+  }
+ },
+ "length": {
+  "validation_quantiles": {
+   "0.1": 5.0,
+   "0.2": 7.0,
+   "0.3": 8.0,
+   "0.4": 10.0,
+   "0.5": 12.0,
+   "0.6": 14.0,
+   "0.7": 16.0,
+   "0.8": 18.0,
+   "0.9": 20.0
+  },
+  "bucket_edges": [
+   8.0,
+   12.0,
+   17.0
+  ]
+ },
+ "seen_unseen": {
+  "train-5k": {
+   "seen": 0.5986683928241169,
+   "unseen": 0.4013316071758831,
+   "spans": 10814,
+   "by_class": {
+    "CARDINAL": 0.7829169480081026,
+    "DATE": 0.5681207051090529,
+    "DECIMAL": 0.08733624454148471,
+    "MEASURE": 0.11778846153846154,
+    "MONEY": 0.021621621621621623,
+    "ORDINAL": 0.850609756097561
+   }
+  },
+  "train-20k": {
+   "seen": 0.6947475494729055,
+   "unseen": 0.3052524505270945,
+   "spans": 10814,
+   "by_class": {
+    "CARDINAL": 0.8811613774476705,
+    "DATE": 0.658051986853899,
+    "DECIMAL": 0.2663755458515284,
+    "MEASURE": 0.28365384615384615,
+    "MONEY": 0.10810810810810811,
+    "ORDINAL": 0.9115853658536586
+   }
+  },
+  "train-100k": {
+   "seen": 0.8294803033105234,
+   "unseen": 0.17051969668947664,
+   "spans": 10814,
+   "by_class": {
+    "CARDINAL": 0.9318028359216746,
+    "DATE": 0.8228264117119809,
+    "DECIMAL": 0.5152838427947598,
+    "MEASURE": 0.49759615384615385,
+    "MONEY": 0.34054054054054056,
+    "ORDINAL": 0.9573170731707317
+   }
+  },
+  "train-short-100k": {
+   "seen": 0.8460928652321631,
+   "unseen": 0.1539071347678369,
+   "spans": 8830,
+   "by_class": {
+    "CARDINAL": 0.9573196756295348,
+    "DATE": 0.8173110414489725,
+    "DECIMAL": 0.6338028169014085,
+    "MEASURE": 0.5495495495495496,
+    "MONEY": 0.45454545454545453,
+    "ORDINAL": 0.9658703071672355
+   }
+  }
+ },
+ "exp_d": {
+  "short_max_words": 20,
+  "train_short_requested": 100000,
+  "train_short_available": 453367,
+  "train_short_size": 100000,
+  "val_short_size": 9025,
+  "test_in_range": 9014,
+  "test_out_of_range": 986
+ },
+ "requested_sizes": {
+  "val": 10000,
+  "test": 10000,
+  "train": {
+   "5k": 5000,
+   "20k": 20000,
+   "100k": 100000
+  }
+ },
+ "actual_sizes": {
+  "train-5k": 5000,
+  "train-20k": 20000,
+  "train-100k": 100000,
+  "train-short-100k": 100000,
+  "val": 10000,
+  "val-short": 9025,
+  "test": 10000
+ },
+ "real_epochs_per_virtual_epoch": {
+  "5k": 4.0,
+  "20k": 1.0,
+  "100k": 0.2
+ },
+ "virtual_epoch_examples": 20000,
+ "hashes": {
+  "train-5k.jsonl": "67d31e510ef65caf6a4708f5e42310236aa45d8636c2ba873d3b38ab36d2d146",
+  "train-20k.jsonl": "79478601aabc3fc1392bf873540f0c1ec7b62a9ea2b8e31de74432f61a9e61a5",
+  "train-100k.jsonl": "540ebac5129134d97de0668cc539b6bf14994761e5a799a9bf11d493b4c195e0",
+  "train-short-100k.jsonl": "003cd98473ff01fad27453fd54eea690776b4e528d5a0317216834e25f64f91f",
+  "val.jsonl": "50ab9cc305febd5dc90f6478d84224db9fe50dbdbfed29eab76abd1c9b6cd860",
+  "val-short.jsonl": "0fbe56d7887012019fb24d910f3b7f394198ea4c0be6cead850b8b75b0dbc0b8",
+  "test.jsonl": "331d99d06e7c3c427238f5595b8ffc89ed4979aed24a06c058defbdf42a28895",
+  "split_ids.json": "4027ff152c230ed33cf519de7d433cd4757e1115ece530532947fbd84e2fceed",
+  "vocab.json": "d26d6d08bb567a26ec322061d92aa49bb7454b7fcf0ed581f28c9895a02ce3ad"
+ },
+ "mapping_sha256": "ffba78359a5691f822658edad1a2d4968c8a2993a9b3f67179e59a98fa4d6dab"
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "sc4001gp-tc1-ref-test",
+  "title": "sc4001gp tc1 ref test",
+  "guard_hours": 1,
+  "smoke": true,
+  "pytest": true,
+  "chains": [
+    [
+      "python scripts/run_t5.py configs/itn-ref_t5-pre-20k.yaml --search --lr 0.0003 --batch-size 64 --seed 0 --device cuda",
+      "python scripts/run_t5.py configs/itn-ref_t5-lora-100k.yaml --search --train-size 20k --lr 0.001 --batch-size 64 --seed 0 --device cuda"
+    ],
+    [
+      "{nemo_python} scripts/score_nemo.py infer --split val --limit 10 --out outputs/smoke/nemo/nemo_val_raw.jsonl"
+    ]
+  ]
+}

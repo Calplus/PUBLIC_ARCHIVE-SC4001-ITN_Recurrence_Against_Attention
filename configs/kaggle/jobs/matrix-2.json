@@ -1,0 +1,26 @@
+{
+  "slug": "sc4001gp-matrix-2",
+  "title": "sc4001gp matrix 2",
+  "internet": true,
+  "guard_hours": 10,
+  "chains": [
+    [
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-100k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-5k.yaml --seed 2 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-5k.yaml --seed 3 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-100k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-20k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-extrap_tf-char-short-100k.yaml --seed 0 --device cuda",
+      "python scripts/run_experiment.py configs/itn-extrap_tf-char-short-100k.yaml --seed 2 --device cuda"
+    ],
+    [
+      "python scripts/run_experiment.py configs/itn-size_tf-char-20k.yaml --seed 2 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-20k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-100k.yaml --seed 3 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_tf-char-5k.yaml --seed 1 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-fixed-20k.yaml --seed 4 --device cuda",
+      "python scripts/run_experiment.py configs/itn-size_lstm-attn-20k.yaml --seed 3 --device cuda",
+      "python scripts/run_experiment.py configs/itn-extrap_lstm-attn-short-100k.yaml --seed 1 --device cuda"
+    ]
+  ]
+}
