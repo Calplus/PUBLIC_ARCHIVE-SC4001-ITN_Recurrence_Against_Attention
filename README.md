@@ -30,6 +30,10 @@ Project report: **(REDACTED TO PRESERVE PRIVACY DUE TO MEMBERS' NAMES IN THE REP
   <img alt="Status" src="https://img.shields.io/badge/status-archived-lightgrey" />
 </p>
 
+<p align="center">
+  <img alt="SC4001 Neural Networks &amp; Deep Learning, Course Grade: A" src="github_images/course-grade.svg" width="270" />
+</p>
+
 ## At a Glance
 
 - Controlled comparison: `lstm-fixed` (fixed context vector), `lstm-attn` (Luong attention) and `tf-char` (pre-norm character Transformer, parameter count within 2 percent of `lstm-attn`) share one training protocol, and paired configs differ in `model.family` alone.
@@ -113,7 +117,7 @@ The figures are copies of the figures in the project report. The code that drew 
 
 ## The project
 
-This archive holds the code, the configurations and three report figures. It holds no run records or results files. Running the code writes the run records, their summaries and the loss curves. The tables and hypothesis outcomes under Results came from analysis code that is not part of this archive. The project report is not part of it either.
+This archive holds the code, the configurations, three report figures and a course grade image. It holds no run records or results files. Running the code writes the run records, their summaries and the loss curves. The tables and hypothesis outcomes under Results came from analysis code that is not part of this archive. The project report is not part of it either.
 
 Speech recognition writes numbers, dates, amounts of money and measurements as words ("one hundred twenty three dollars and forty cents"). Inverse text normalisation (ITN) converts this spoken form back into the written form ("$123.40"). The project compares a recurrent encoder-decoder (an LSTM, with and without attention) with a character-level Transformer on English ITN. The three families are trained from scratch at matched parameter count and training protocol, at 5k, 20k and 100k training sentence pairs. A fine-tuned T5-Small, a LoRA variant of it and a grammar-based system (NeMo) serve as references.
 
@@ -147,7 +151,7 @@ Table 1. The systems. The three from-scratch families differ in `model.family` a
 | `configs/` | one YAML file per experiment condition, `itn_protocol.yaml` (the shared training budget and search rule), `selected/` (the chosen hyperparameters), `search/` (the generated search grid) and `kaggle/jobs/` (job specs for Kaggle and the cluster); described in `configs/README.md` |
 | `data/` | `README.md` (source, licence and preparation) and `prepared/itn/` with `stats.json`, `split_ids.json` and `vocab.json` |
 | `tests/` | the pytest suite, which runs on the CPU |
-| `github_images/` | the three report figures shown under Results |
+| `github_images/` | the three report figures shown under Results, and the course grade image |
 
 Table 2. Repository structure.
 
